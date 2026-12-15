@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 7808dcc4-8f50-42c4-bad1-d69fe5f045fe
 title: Spreadsheets
+description: "Explore Open XML SDK guidance for spreadsheet documents, including workbook structure, cell values, worksheets, charts, formulas, and PivotTables."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 11/01/2017
 ms.localizationpriority: high
 ---

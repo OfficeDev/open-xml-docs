@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: b0d3d890-431a-4838-89dc-1f0dccd5dcd0
 title: 'How to: Get the contents of a document part from a package'
+description: 'Retrieve the XML contents of a Word document comments part with the Open XML SDK and a stream reader, using C# or Visual Basic.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/08/2025
 ms.localizationpriority: high
 ---

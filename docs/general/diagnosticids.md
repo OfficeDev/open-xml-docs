@@ -1,10 +1,11 @@
 ---
 title: Diagnostic IDs
+description: 'Learn about Open XML SDK diagnostic IDs for experimental APIs and how to suppress specific compiler warnings in code or project settings.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/08/2025
 ms.localizationpriority: high
 ---

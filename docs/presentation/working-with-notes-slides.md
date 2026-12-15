@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 56d28bc5-c9ea-4c0e-b2f5-20be9c16d290
 title: Working with notes slides
+description: "Explore PresentationML notes slides and the Open XML SDK NotesSlide class. Use sample code to add notes and create missing notes master and theme parts."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/16/2025
 ms.localizationpriority: medium
 ---
@@ -168,7 +169,7 @@ the `CommonSlideData` class.
 --------------------------------------------------------------------------------
 ## Open XML SDK Code Example
 
-> In the following code snippets `P` represents the <xref:DocumentFormat.OpenXml.Presentation> namespace and `D` represents the <ref:DocumentFormat.OpenXml.Drawing> namespace.
+> In the following code snippets `P` represents the <xref:DocumentFormat.OpenXml.Presentation> namespace and `D` represents the <xref:DocumentFormat.OpenXml.Drawing> namespace.
 
 In the snippet below, a presentation is opened with `Presentation.Open` and the first <xref:DocumentFormat.OpenXml.Packaging.SlidePart>
 is retrieved or added if the presentation does not already have a `SlidePart`.

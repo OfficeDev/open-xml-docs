@@ -5,10 +5,11 @@ api_type:
 - schema
 ms.assetid: 41c001da-204e-4669-a722-76c9f7928281
 title: 'How to: Calculate the sum of a range of cells in a spreadsheet document'
+description: "Calculate the sum of a contiguous range of spreadsheet cells with the Open XML SDK, then write the result to a specified cell in the worksheet."
 ms.suite: office
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/09/2025
 ms.localizationpriority: high
 ---

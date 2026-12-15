@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: cfb75725-f3a7-43c0-85f4-7bb4c3f448ca
 title: 'How to: Replace the theme part in a word processing document'
+description: 'Replace a Word document theme part with the Open XML SDK by deleting the existing part and loading a new theme from an XML file.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/08/2025
 ms.localizationpriority: medium
 ---

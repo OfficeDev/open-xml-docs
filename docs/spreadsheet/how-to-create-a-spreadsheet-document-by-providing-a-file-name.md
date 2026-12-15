@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 03ac59c4-49a6-4721-8931-d045c4c9ddde
 title: 'How to: Create a spreadsheet document by providing a file name'
+description: "Create a spreadsheet document from a file name with the Open XML SDK. Add a workbook part and a worksheet to build the basic document structure."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/09/2025
 ms.localizationpriority: high
 ---

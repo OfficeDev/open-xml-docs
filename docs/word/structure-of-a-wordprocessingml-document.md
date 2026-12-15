@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 03636fa2-be44-4e8d-9c26-7d38415bb459
 title: Structure of a WordprocessingML document
+description: "Explore WordprocessingML document structure, package parts, and Open XML SDK classes. Learn the elements needed to create a minimal Word document."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/12/2024
 ms.localizationpriority: high
 ---

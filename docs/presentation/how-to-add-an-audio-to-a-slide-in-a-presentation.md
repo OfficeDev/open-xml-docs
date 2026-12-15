@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 0265732e-d81a-4654-b0ba-d9d87e544f7c
 title: 'How to: Add an audio file to a slide in a presentation'
+description: "Add an audio file to the last slide in a presentation with the Open XML SDK. Explore audio elements, media references, and sample code."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 03/31/2025
 ms.localizationpriority: medium
 ---

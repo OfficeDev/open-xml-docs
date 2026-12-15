@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 1fbc6d30-bfe4-4b2b-8fd8-0c5a400d1e03
 title: Working with runs
+description: "Work with WordprocessingML runs using the Open XML SDK. Use Run, RunProperties, and Text objects to add text and apply bold formatting in a document."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/12/2024
 ms.localizationpriority: high
 ---

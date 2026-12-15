@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 43c49a6d-96b5-4e87-a5bf-01629d61aad4
 title: Open XML SDK for Office design considerations
+description: 'Understand Open XML SDK limitations for file conversion, document validation, layout, and Excel recalculation before designing your application.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 11/01/2017
 ms.localizationpriority: high
 ---

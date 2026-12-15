@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: e5e9c6ba-b422-4639-bb8c-6da521307f13
 title: 'How to: Remove hidden text from a word processing document'
+description: "Remove text runs marked with Vanish from a Word document body using the Open XML SDK. Explore hidden text formatting and remove extra Vanish elements."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 02/02/2024
 ms.localizationpriority: medium
 ---
