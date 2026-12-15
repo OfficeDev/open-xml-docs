@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 7b72277f-3c5e-43ba-bbd8-7467cf532c95
 title: Working with WordprocessingML tables
+description: "Work with WordprocessingML tables using the Open XML SDK. Explore table properties, grids, rows, and cells, and insert a one-row, three-column table."
 ms.suite: office
 
 ms.author: o365devx

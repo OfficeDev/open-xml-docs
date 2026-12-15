@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: cbb4547e-45fa-48ee-872e-8727beec6dfa
 title: 'How to: Search and replace text in a document part'
+description: 'Explore regular expression search and replace in a Word document part with the Open XML SDK, including the risk of corrupting XML markup.'
 ms.suite: office
 
 ms.author: o365devx

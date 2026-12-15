@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 95fd9dcd-41e9-4e83-9191-2f3110ae73d5
 title: 'How to: Move a slide to a new position in a presentation'
+description: "Move a slide within a presentation with the Open XML SDK. Count slides, check source and target indexes, and update the slide order with sample code."
 ms.suite: office
 
 ms.author: o365devx

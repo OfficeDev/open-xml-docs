@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 9d390cf8-1654-4a75-b3b8-4aba86ed1476
 title: 'How to: Insert a table into a word processing document'
+description: "Insert a table into a Word document with the Open XML SDK. Set table borders and cell widths, add text to a cell, and copy a cell to build a row."
 ms.suite: office
 
 ms.author: o365devx

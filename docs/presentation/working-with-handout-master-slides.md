@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: fb4b293c-9a23-44b7-8af6-afe5fac6611a
 title: Working with handout master slides
+description: "Explore handout master slides in PresentationML and the Open XML SDK HandoutMaster class, with child element mappings, sample code, and generated XML."
 ms.suite: office
 
 ms.author: o365devx

@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: b7d5d1fd-dcdf-4f88-9d57-884562c8144f
 title: 'How to: Get the titles of all the slides in a presentation'
+description: "Retrieve all slide titles from a presentation with the Open XML SDK. Use C# or Visual Basic sample code to list each title on a separate line."
 ms.suite: office
 
 ms.author: o365devx

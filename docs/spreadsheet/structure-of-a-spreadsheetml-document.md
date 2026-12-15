@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 3b35a153-c8ff-4dc7-96d5-02c515f31770
 title: Structure of a SpreadsheetML document
+description: "Explore SpreadsheetML document structure and its Open XML SDK classes. Create a minimal workbook and examine worksheet parts and relationships."
 ms.suite: office
 
 ms.author: o365devx

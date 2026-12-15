@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 4fbda0e3-5676-4a8f-ba62-3fba59fa418b
 title: What's new in the Open XML SDK
+description: 'Review Open XML SDK release notes to learn about added features, bug fixes, API updates, and breaking changes across SDK versions.'
 ms.suite: office
 
 ms.author: o365devx

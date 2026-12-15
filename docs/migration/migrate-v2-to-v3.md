@@ -1,5 +1,6 @@
 ---
 title: 'Migrate from v2.x to v3.0'
+description: 'Migrate to Open XML SDK 3.0 by reviewing breaking changes to packages, supported frameworks, API types, and document processing behavior.'
 ms.suite: office
 
 ms.author: o365devx

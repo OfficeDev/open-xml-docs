@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: c9b2ce55-548c-4443-8d2e-08fe1f06b7d7
 title: 'How to: Add a new document part that receives a relationship ID to a package'
+description: 'Learn how to use the Open XML SDK to add document parts with specified relationship IDs to a Word document, with C# and Visual Basic examples.'
 ms.suite: office
 
 ms.author: o365devx

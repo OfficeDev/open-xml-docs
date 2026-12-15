@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 7b72277f-3c5e-43ba-bbd8-7467cf532c95
 title: Working with SpreadsheetML tables
+description: "Explore SpreadsheetML tables and the Open XML SDK Table class. Learn how table definitions, columns, and filters relate to worksheet cell data."
 ms.suite: office
 
 ms.author: o365devx

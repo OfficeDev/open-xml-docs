@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: e3adae2b-c7e8-45f4-b1fc-93d937f4b3b1
 title: 'How to: Change the fill color of a shape in a presentation'
+description: "Change the fill color of the first shape on the first slide in a presentation with the Open XML SDK, using C# or Visual Basic sample code."
 ms.suite: office
 
 ms.author: o365devx

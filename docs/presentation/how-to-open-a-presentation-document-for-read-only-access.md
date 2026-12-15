@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 8dc8a6ac-aa9e-47cc-b45e-e128fcec3c57
 title: 'How to: Open a presentation document for read-only access'
+description: "Open a presentation for read-only access with the Open XML SDK. Explore Open method overloads and sample code to extract text from a slide."
 ms.suite: office
 
 ms.author: o365devx

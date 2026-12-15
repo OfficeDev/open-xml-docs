@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 7dfd78a3-e233-4abd-8c17-1e384780d3ec
 title: Working with slide masters
+description: "Explore PresentationML slide masters and the Open XML SDK SlideMaster class, including shared slide content, text styles, sample code, and generated XML."
 ms.suite: office
 ms.author: o365devx
 author: o365devx

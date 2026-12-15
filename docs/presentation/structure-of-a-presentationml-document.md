@@ -5,6 +5,7 @@ api_type:
 - schema
 ms.assetid: fe780fcd-ed8f-4ee1-938e-cf3bb358ccae
 title: Structure of a PresentationML document
+description: "Explore PresentationML document structure, package parts, and their Open XML SDK classes, with examples of minimum and typical presentations."
 ms.suite: office
 ms.author: o365devx
 author: o365devx

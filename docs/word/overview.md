@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 4fcb7fbb-0796-4737-8f05-acbcfa9e1a06
 title: Word processing
+description: "Explore Open XML SDK how-to topics for Word documents. Find guidance on document structure, text, tables, comments, styles, and validation."
 ms.suite: office
 
 ms.author: o365devx

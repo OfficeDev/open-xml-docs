@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: dd42a9a3-5c16-4cab-ad6d-506cf822ec7a
 title: Introduction to markup compatibility
+description: 'Learn how Open XML SDK markup compatibility settings control preprocessing, alternate content, and filtering for target Office file format versions.'
 ms.suite: office
 
 ms.author: o365devx

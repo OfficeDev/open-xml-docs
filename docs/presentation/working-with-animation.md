@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: d4ef73a6-888a-4476-9e21-4df76782127f
 title: Working with animation
+description: "Explore PresentationML animation and the Open XML SDK Animate class, including common behaviors, time-animated values, timing, and target elements."
 ms.suite: office
 
 ms.author: o365devx

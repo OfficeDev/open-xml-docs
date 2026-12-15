@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 119a7eb6-9a02-4914-b651-9ba090bf7994
 title: Working with sheets
+description: "Explore SpreadsheetML worksheets, chart sheets, and dialog sheets with the Open XML SDK. Learn how rows, cells, and values define worksheet data."
 ms.suite: office
 
 ms.author: o365devx

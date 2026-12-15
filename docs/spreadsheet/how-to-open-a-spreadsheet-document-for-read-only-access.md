@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 625bf571-5630-47f8-953f-e9e1a93e3229
 title: 'How to: Open a spreadsheet document for read-only access'
+description: "Open a spreadsheet for read-only access with the Open XML SDK. Use a file path or stream to inspect document information without changing the file."
 ms.suite: office
 
 ms.author: o365devx

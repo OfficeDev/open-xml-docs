@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 1771fc05-dd94-40e3-a788-6a13809d64f3
 title: 'Create a word processing document by providing a file name'
+description: "Create a Word document from a file name with the Open XML SDK. Add a main document part and build paragraphs, runs, and text with WordprocessingML."
 ms.suite: office
 
 ms.author: o365devx

@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: d6daf04e-3e45-4570-a184-8f0449c7ab91
 title: 'How to: Get all the external hyperlinks in a presentation'
+description: "Get external hyperlinks from all slides in a presentation with the Open XML SDK. Use C# or Visual Basic sample code to return a list of URIs."
 ms.suite: office
 
 ms.author: o365devx

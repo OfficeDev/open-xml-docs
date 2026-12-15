@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 6de46612-f864-413f-a504-11ea85f1f88f
 title: 'How to: Get all the text in a slide in a presentation'
+description: "Extract text from a specific presentation slide with the Open XML SDK. Follow sample code that returns the slide paragraphs as an array of strings."
 ms.suite: office
 
 ms.author: o365devx

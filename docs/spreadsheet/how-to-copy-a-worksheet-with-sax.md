@@ -5,6 +5,7 @@ api_type:
 - schema
 ms.assetid: 2ad4855c-1c83-4dab-b93f-2bae13fac644
 title: 'How to: Copy a Worksheet Using SAX (Simple API for XML)'
+description: "Copy a large worksheet with the Open XML SDK using SAX to read and write elements one at a time. Compare this approach with DOM-based copying."
 ms.suite: office
 
 ms.author: o365devx

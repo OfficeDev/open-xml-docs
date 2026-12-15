@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: dd28d239-42be-42a9-893e-b65338fe184e
 title: 'How to: Parse and read a large spreadsheet document'
+description: "Read a large Excel spreadsheet with the Open XML SDK. Compare DOM and SAX parsing and use OpenXmlReader to process XML one element at a time."
 ms.suite: office
 
 ms.author: o365devx

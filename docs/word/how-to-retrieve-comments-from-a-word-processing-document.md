@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 70839c86-36ef-4b67-a682-abd5114b2bfe
 title: 'How to: Retrieve comments from a word processing document'
+description: "Retrieve comments from a Word document with the Open XML SDK. Open the file read-only, access the comments part, and display comment text."
 ms.suite: office
 
 ms.author: o365devx

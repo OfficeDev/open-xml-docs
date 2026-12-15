@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 536c94b5-dd25-4173-ad6a-b72b95dd7f31
 title: 'How to: Add a video to a slide in a presentation'
+description: "Add a video to the first slide in a presentation with the Open XML SDK. Explore the video file structure, media references, and sample code."
 ms.suite: office
 
 ms.author: o365devx

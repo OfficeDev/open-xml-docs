@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 3b892a6a-2972-461e-94a9-0a1ede854bda
 title: 'Delete all the comments by an author from all the slides in a presentation'
+description: "Delete modern PowerPoint comments by a specified author across presentation slides with the Open XML SDK, and remove the author from the authors list."
 ms.suite: office
 
 ms.author: o365devx

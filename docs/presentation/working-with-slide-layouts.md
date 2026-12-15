@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 1ec087c3-8b9e-46a9-9c3c-14586908eb0e
 title: Working with slide layouts
+description: "Explore PresentationML slide layouts and the Open XML SDK SlideLayout class, including child elements, attributes, layout creation code, and generated XML."
 ms.suite: office
 
 ms.author: o365devx

@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: b3890e64-51d1-4643-8d07-2c9d8e060000
 title: 'How to: Remove a document part from a package'
+description: 'Remove a document part from a Word package with the Open XML SDK by checking for and deleting its document settings part programmatically.'
 ms.suite: office
 
 ms.author: o365devx

@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 9774217d-1f71-494a-9ab9-a711661f8e83
 title: 'How to: Reply to a comment in a presentation'
+description: "Reply to modern PowerPoint comments on the first slide with the Open XML SDK. Follow sample code to add reply text, author information, and timestamps."
 ms.suite: office
 
 ms.author: o365devx

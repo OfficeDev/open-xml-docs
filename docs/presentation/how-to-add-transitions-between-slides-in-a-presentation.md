@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 5471f369-ad02-41c3-a5d3-ebaf618d185a
 title: 'How to: Add transitions between slides in a presentation'
+description: "Add random bar transitions to all slides in a presentation with the Open XML SDK, using sample code that includes fallback transition markup."
 ms.suite: office
 
 ms.author: o365devx

@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 8a9117f7-066e-409c-8681-a26610c0eede
 title: Working with paragraphs
+description: "Work with WordprocessingML paragraphs using the Open XML SDK. Explore paragraph properties, runs, and text, and see how to add a paragraph to a document."
 ms.suite: office
 
 ms.author: o365devx

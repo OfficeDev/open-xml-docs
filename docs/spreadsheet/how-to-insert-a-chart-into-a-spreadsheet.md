@@ -5,6 +5,7 @@ api_type:
 - schema
 ms.assetid: 281776d0-be75-46eb-8fdc-a1f656291175
 title: 'How to: Insert a chart into a spreadsheet document'
+description: "Insert a clustered column chart into a spreadsheet with the Open XML SDK. Create chart and drawing parts, define axes, and position the chart."
 ms.suite: office
 ms.author: o365devx
 author: o365devx

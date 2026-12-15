@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 7dbfd93c-a9e3-4465-9b57-4a043b07b807
 title: 'Copy contents of an Open XML package part to a document part in a different package'
+description: 'Copy theme part contents between Word document packages with the Open XML SDK using stream readers and writers in C# or Visual Basic.'
 ms.suite: office
 
 ms.author: o365devx

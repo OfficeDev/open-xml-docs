@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 56d28bc5-c9ea-4c0e-b2f5-20be9c16d290
 title: Working with notes slides
+description: "Explore PresentationML notes slides and the Open XML SDK NotesSlide class. Use sample code to add notes and create missing notes master and theme parts."
 ms.suite: office
 
 ms.author: o365devx

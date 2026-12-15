@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 36664cc7-30ef-4e9b-b569-846a9e404219
 title: Working with the shared string table
+description: "Explore the SpreadsheetML shared string table with the Open XML SDK. Store repeated text once, reference strings by index, and preserve rich text."
 ms.suite: office
 
 ms.author: o365devx

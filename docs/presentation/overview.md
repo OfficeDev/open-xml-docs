@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 0a81a7fb-c431-4f53-a199-e72eea91f360
 title: Presentations
+description: "Explore Open XML SDK how-to articles for presentations. Find guidance on slides, themes, comments, text extraction, and PresentationML structure."
 ms.suite: office
 
 ms.author: o365devx

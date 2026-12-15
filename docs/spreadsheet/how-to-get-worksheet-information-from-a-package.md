@@ -5,6 +5,7 @@ api_type:
 - schema
 ms.assetid: 124cb0a0-cc47-433f-bad0-06b793890650
 title: 'How to: Get worksheet information from an Open XML package'
+description: "Get worksheet names and IDs from a spreadsheet with the Open XML SDK. Open the package read-only and inspect attributes in the Sheets collection."
 ms.suite: office
 ms.author: o365devx
 author: o365devx

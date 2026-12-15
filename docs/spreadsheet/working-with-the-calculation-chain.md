@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: ffdf5bd3-53f5-4f48-8946-11a0287fb107
 title: Working with the calculation chain
+description: "Learn how the SpreadsheetML calculation chain records the last calculation order of formula cells and how Open XML SDK classes represent it."
 ms.suite: office
 
 ms.author: o365devx

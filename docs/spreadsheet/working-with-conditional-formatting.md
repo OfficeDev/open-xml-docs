@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: b6f5afca-5feb-4003-b803-55dd2f9bf6d2
 title: Working with conditional formatting
+description: "Explore conditional formatting in SpreadsheetML with the Open XML SDK. Learn how rules, data bars, color scales, and icon sets format cell ranges."
 ms.suite: office
 
 ms.author: o365devx

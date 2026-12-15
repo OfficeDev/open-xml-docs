@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 360318b5-9d17-42a1-b707-c3ccd1a89c97
 title: 'How to: Open and add text to a word processing document'
+description: "Append text to an existing Word document with the Open XML SDK. Open the file for editing and add a paragraph with Run and Text objects."
 ms.suite: office
 
 ms.author: o365devx

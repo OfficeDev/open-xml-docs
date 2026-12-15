@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: a20bf30b-204e-4c57-8ca3-badf4b0b3e03
 title: 'How to: Validate a word processing document'
+description: "Validate a Word document with the Open XML SDK and report error details and counts. Explore examples for a regular file and one with a schema error."
 ms.suite: office
 
 ms.author: o365devx

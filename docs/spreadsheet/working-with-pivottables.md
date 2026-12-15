@@ -6,6 +6,7 @@ api_type:
 - schema
 ms.assetid: 96697c37-3fa7-4814-85b6-657439435ce1
 title: Working with PivotTables
+description: "Explore PivotTables in SpreadsheetML and the Open XML SDK classes for table definitions, fields, pivot cache definitions, and cached source records."
 ms.suite: office
 
 ms.author: o365devx
