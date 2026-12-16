@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: fe261589-7b04-47df-8ee9-26b444e587b0
 title: 'How to: Create a package'
+description: 'Create a Word document package from WordprocessingML markup with the Open XML SDK, including a main document part and a paragraph of text.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/03/2025
 ms.localizationpriority: medium
 ---

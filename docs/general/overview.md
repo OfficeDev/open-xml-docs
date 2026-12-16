@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: edbe267a-ced9-43fd-a702-fd0165cb3438
 title: Packages and general
+description: 'Find Open XML SDK guidance for working with packages and document parts, including custom features, markup compatibility, themes, and text.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/03/2025
 ms.localizationpriority: high
 ---

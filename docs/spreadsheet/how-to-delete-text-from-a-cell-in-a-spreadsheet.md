@@ -5,11 +5,12 @@ api_type:
 - schema
 ms.assetid: 4b395c48-b469-4d69-b229-d4bad3f3dd8b
 title: 'How to: Delete text from a cell in a spreadsheet document'
+description: "Delete text from a spreadsheet cell with the Open XML SDK. Remove unused shared string items and refresh string references in worksheet cells."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/09/2025
 ms.localizationpriority: high
 ---

@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 75cff172-b29d-475a-8eb5-d8e90642f015
 title: 'How to: Open a word processing document from a stream'
+description: "Open a Word document from an existing stream with the Open XML SDK. Access the main document body and append text in a new paragraph."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 02/05/2024
 ms.localizationpriority: high
 ---

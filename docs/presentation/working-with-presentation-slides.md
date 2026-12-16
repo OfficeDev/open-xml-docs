@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: ee6c905b-26c5-4aed-a414-9aa826364a23
 title: Working with presentation slides
+description: "Explore presentation slides in PresentationML and the Open XML SDK Slide class, with child element mappings, slide creation code, and generated XML."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 09/20/2024
 ms.localizationpriority: high
 ---

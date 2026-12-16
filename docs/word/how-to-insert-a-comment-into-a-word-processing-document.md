@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 474f0a6c-62c8-4f04-b3f9-cd613a6e48d0
 title: 'How to: Insert a comment into a word processing document'
+description: "Insert a comment on the first paragraph of a Word document with the Open XML SDK. Create a comments part and link the comment to a text range."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 02/08/2024
 ms.localizationpriority: medium
 ---

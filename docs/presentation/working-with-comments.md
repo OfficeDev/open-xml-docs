@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: d7f0f1d3-bcf9-40b5-aaa4-4a08d862ac8e
 title: Working with comments
+description: "Explore PresentationML comment elements and the Open XML SDK Comment class, including author information, comment positions, text, and XML examples."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 11/26/2024
 ms.localizationpriority: medium
 ---

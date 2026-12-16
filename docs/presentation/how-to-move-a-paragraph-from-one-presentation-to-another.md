@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: ef817bef-27cd-4c2a-acf3-b7bba17e6e1e
 title: 'How to: Move a paragraph from one presentation to another'
+description: "Move a paragraph between the first slides of two presentations with the Open XML SDK. Clone the paragraph, insert it, and replace the source text."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 12/02/2024
 ms.localizationpriority: medium
 ---

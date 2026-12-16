@@ -46,7 +46,7 @@ the `workbook`, `sheets`, `sheet`, `worksheet`, and `sheetData` elements.
 | **SpreadsheetML Element**|**Open XML SDK Class**|**Description** |
 |--|--|--|
 | `<workbook/>`|<xref:DocumentFormat.OpenXml.Spreadsheet.Workbook>|The root element for the main document part. |
-| `<sheets/>`|<xref:DocumentFormat.OpenXml.Spreadsheet.Sheets>|The container for the block level structures such as sheet, fileVersion, and  |others specified in the [!include[ISO/IEC 29500 URL](../iso-iec-29500-link.md)] specification.
+| `<sheets/>`|<xref:DocumentFormat.OpenXml.Spreadsheet.Sheets>|The container for the block level structures such as sheet, fileVersion, and others specified in the [!include[ISO/IEC 29500 URL](../iso-iec-29500-link.md)] specification. |
 | `<sheet/>`|<xref:DocumentFormat.OpenXml.Spreadsheet.Sheet>|A sheet that points to a sheet definition file. |
 | `<worksheet/>`|<xref:DocumentFormat.OpenXml.Spreadsheet.Worksheet>|A sheet definition file that contains the sheet data. |
 | `<sheetData/>`|<xref:DocumentFormat.OpenXml.Spreadsheet.SheetData>|The cell table, grouped together by rows. |

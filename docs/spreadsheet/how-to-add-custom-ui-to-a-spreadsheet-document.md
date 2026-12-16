@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: fdb29547-c295-4e7d-9fc5-d86d8d8c2967
 title: 'How to: Add custom UI to a spreadsheet document'
+description: "Add custom ribbon UI to an Excel workbook with the Open XML SDK. Use XML customization and a macro to connect a ribbon button to an action."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/09/2025
 ms.localizationpriority: high
 ---

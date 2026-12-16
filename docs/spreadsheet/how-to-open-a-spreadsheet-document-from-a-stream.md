@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 7fde676b-81b6-4210-82bf-f74d0d925dec
 title: 'How to: Open a spreadsheet document from a stream'
+description: "Open a spreadsheet document from an existing stream with the Open XML SDK. Add a worksheet and manage the stream lifetime in your calling code."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/10/2025
 ms.localizationpriority: high
 ---

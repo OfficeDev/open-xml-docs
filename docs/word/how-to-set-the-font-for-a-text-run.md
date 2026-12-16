@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: e4e5a2e5-a97e-47b9-a263-6723bd4230a1
 title: 'How to: Set the font for a text run'
+description: "Set the font for a text run in a Word document with the Open XML SDK. Use RunProperties and RunFonts to apply Arial to the first run's ASCII text."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/17/2025
 ms.localizationpriority: high
 ---

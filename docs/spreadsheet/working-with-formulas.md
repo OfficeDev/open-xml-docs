@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 17abd341-abe9-4eee-9bb3-27fded0b04d2
 title: Working with formulas
+description: "Learn how SpreadsheetML stores formulas and cached values with the Open XML SDK CellFormula class. Explore formula syntax and a SUM example."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/14/2025
 ms.localizationpriority: high
 ---

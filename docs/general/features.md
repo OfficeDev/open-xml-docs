@@ -1,10 +1,11 @@
 ---
 title: Custom SDK Features
+description: 'Explore Open XML SDK feature collections, inheritance, and built-in features for customizing package and part behavior and tracking events.'
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 11/13/2023
 ms.localizationpriority: medium
 ---

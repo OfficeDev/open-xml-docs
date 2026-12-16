@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: debad542-5915-45ad-a71c-eeb95b40ec1a
 title: 'How to: Get all the text in all slides in a presentation'
+description: "Get text from every slide in a presentation with the Open XML SDK. Use C# or Visual Basic sample code to read the file and retrieve slide text."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 12/04/2024
 ms.localizationpriority: medium
 ---

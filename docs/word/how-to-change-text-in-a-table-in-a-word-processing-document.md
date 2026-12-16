@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 69f7c94e-2b8c-4bec-be8c-31933e2ee042
 title: 'How to: Change text in a table in a word processing document'
+description: "Change text in a Word table cell with the Open XML SDK. Locate a row and cell, then replace text in the first run of its first paragraph."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 05/14/2024
 ms.localizationpriority: high
 ---

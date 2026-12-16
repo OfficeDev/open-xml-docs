@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 6079a1ae-4567-4d99-b350-b819fd06fe5c
 title: 'How to: Insert a new slide into a presentation'
+description: "Insert a new slide at a specified index in a presentation with the Open XML SDK. Follow sample code to add title and body shapes to the slide."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 12/03/2024
 ms.localizationpriority: high
 ---

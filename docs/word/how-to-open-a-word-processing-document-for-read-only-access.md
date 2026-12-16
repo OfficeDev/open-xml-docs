@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: c811c2c7-1066-45a5-a724-33d0fbfd5284
 title: 'How to: Open a word processing document for read-only access'
+description: "Open a Word document for read-only access with the Open XML SDK. Explore file, stream, and package examples to inspect content without saving changes."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/16/2025
 ms.localizationpriority: high
 ---

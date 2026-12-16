@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 403abe97-7ab2-40ba-92c0-d6312a6d10c8
 title: 'How to: Add a comment to a slide in a presentation'
+description: "Add a modern PowerPoint comment to the first slide in a presentation with the Open XML SDK, including author information and comment parts."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/02/2025
 ms.localizationpriority: medium
 ---

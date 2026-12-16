@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: d7575014-8187-4e55-bafa-15bc317bf8c8
 title: 'How to: Apply a theme to a presentation'
+description: "Apply a theme from one presentation to another with the Open XML SDK. Follow sample code that copies theme parts and updates slide layouts."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 12/05/2023
 ms.localizationpriority: medium
 ---

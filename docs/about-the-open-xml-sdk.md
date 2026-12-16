@@ -5,10 +5,11 @@ api_type:
 - schema
 ms.assetid: 620e86b5-49f2-43dc-85d4-9c7456c09552
 title: About the Open XML SDK for Office
+description: 'Explore Open XML package structure and learn how the Open XML SDK uses strongly typed classes to manipulate and validate Office documents.'
 ms.suite: office
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 11/01/2017
 ms.localizationpriority: high
 ---

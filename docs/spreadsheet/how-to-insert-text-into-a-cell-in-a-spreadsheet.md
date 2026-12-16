@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 5ded6212-e8d4-4206-9025-cb5991bd2f80
 title: 'How to: Insert text into a cell in a spreadsheet document'
+description: "Insert text into a cell on a new worksheet with the Open XML SDK. Add or reuse a shared string, create the cell, and reference the stored text."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/10/2025
 ms.localizationpriority: high
 ---

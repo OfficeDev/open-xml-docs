@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 98781b17-8de4-46e9-b29a-5b4033665491
 title: 'How to: Delete a slide from a presentation'
+description: "Delete a presentation slide by index with the Open XML SDK. Count slides, remove the slide part, and delete its references from custom shows."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 12/31/2024
 ms.localizationpriority: medium
 ---

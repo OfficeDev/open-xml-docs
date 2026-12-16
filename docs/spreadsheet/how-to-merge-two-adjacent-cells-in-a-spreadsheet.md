@@ -6,11 +6,12 @@ api_type:
 - schema
 ms.assetid: 73747a65-0857-4fd4-8362-3613f4169203
 title: 'How to: Merge two adjacent cells in a spreadsheet document'
+description: "Merge two adjacent spreadsheet cells with the Open XML SDK. Create missing cells and learn which cell content remains after the merge."
 ms.suite: office
 
 ms.author: o365devx
 author: o365devx
-ms.topic: conceptual
+ms.topic: article
 ms.date: 01/10/2025
 ms.localizationpriority: high
 ---
