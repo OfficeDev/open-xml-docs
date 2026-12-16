@@ -18,6 +18,9 @@ Module Program
             ' Handle the formatting changes.
             RemoveElements(body.Descendants(Of ParagraphPropertiesChange)().Where(Function(c) c.Author?.Value = authorName))
 
+            ' Handle the deleted paragraph marks. This must run before the Deleted elements are removed.
+            MergeParagraphsWithDeletedMarks(body, authorName)
+
             ' Handle the deletions.
             RemoveElements(body.Descendants(Of Deleted)().Where(Function(c) c.Author?.Value = authorName))
             RemoveElements(body.Descendants(Of DeletedRun)().Where(Function(c) c.Author?.Value = authorName))
@@ -39,6 +42,35 @@ Module Program
     Sub RemoveElements(elements As IEnumerable(Of OpenXmlElement))
         For Each element In elements.ToList()
             element.Remove()
+        Next
+    End Sub
+
+    ' Method to accept deleted paragraph marks by merging each paragraph into the following one
+    Sub MergeParagraphsWithDeletedMarks(body As Body, authorName As String)
+        ' Collect the paragraphs whose paragraph mark was deleted by the specified author
+        Dim paragraphs As List(Of Paragraph) = body.Descendants(Of Paragraph)().
+            Where(Function(p) p.ParagraphProperties?.ParagraphMarkRunProperties?.GetFirstChild(Of Deleted)()?.Author?.Value = authorName).
+            ToList()
+
+        For Each paragraph As Paragraph In paragraphs
+            ' Without a following paragraph there is nothing to merge with.
+            ' The deleted mark is then simply removed with the other deletions.
+            Dim nextParagraph As Paragraph = TryCast(paragraph.NextSibling(), Paragraph)
+            If nextParagraph Is Nothing Then
+                Continue For
+            End If
+
+            ' The merged paragraph keeps the properties of the following paragraph,
+            ' so insert the content right after its paragraph properties (if any).
+            Dim index As Integer = If(nextParagraph.ParagraphProperties Is Nothing, 0, 1)
+
+            For Each child As OpenXmlElement In paragraph.ChildElements.Where(Function(c) Not TypeOf c Is ParagraphProperties).ToList()
+                child.Remove()
+                nextParagraph.InsertAt(child, index)
+                index += 1
+            Next
+
+            paragraph.Remove()
         Next
     End Sub
 

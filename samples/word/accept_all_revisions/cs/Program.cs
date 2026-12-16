@@ -21,6 +21,9 @@ static void AcceptAllRevisions(string fileName, string authorName)
         // Handle the formatting changes.
         RemoveElements(body.Descendants<ParagraphPropertiesChange>().Where(c => c.Author?.Value == authorName));
 
+        // Handle the deleted paragraph marks. This must run before the Deleted elements are removed.
+        MergeParagraphsWithDeletedMarks(body, authorName);
+
         // Handle the deletions.
         RemoveElements(body.Descendants<Deleted>().Where(c => c.Author?.Value == authorName));
         RemoveElements(body.Descendants<DeletedRun>().Where(c => c.Author?.Value == authorName));
@@ -46,6 +49,37 @@ static void RemoveElements(IEnumerable<OpenXmlElement> elements)
     foreach (var element in elements.ToList())
     {
         element.Remove();
+    }
+}
+
+// Method to accept deleted paragraph marks by merging each paragraph into the following one
+static void MergeParagraphsWithDeletedMarks(Body body, string authorName)
+{
+    // Collect the paragraphs whose paragraph mark was deleted by the specified author
+    List<Paragraph> paragraphs = body.Descendants<Paragraph>()
+        .Where(p => p.ParagraphProperties?.ParagraphMarkRunProperties?.GetFirstChild<Deleted>()?.Author?.Value == authorName)
+        .ToList();
+
+    foreach (Paragraph paragraph in paragraphs)
+    {
+        // Without a following paragraph there is nothing to merge with.
+        // The deleted mark is then simply removed with the other deletions.
+        if (paragraph.NextSibling() is not Paragraph nextParagraph)
+        {
+            continue;
+        }
+
+        // The merged paragraph keeps the properties of the following paragraph,
+        // so insert the content right after its paragraph properties (if any).
+        int index = nextParagraph.ParagraphProperties is null ? 0 : 1;
+
+        foreach (OpenXmlElement child in paragraph.ChildElements.Where(c => c is not ParagraphProperties).ToList())
+        {
+            child.Remove();
+            nextParagraph.InsertAt(child, index++);
+        }
+
+        paragraph.Remove();
     }
 }
 
